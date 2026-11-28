@@ -1,5 +1,7 @@
 # 🩺 CRM Sağlık Turizmi Yönetim Sistemi
 
+🌐 [English](README.md) | [Türkçe](README.tr.md)
+
 Bu uygulama, yurt dışından gelen hastaların sağlık hizmetlerinden sistematik ve etkin bir şekilde yararlanabilmesi için geliştiridim. Kullanıcı dostu bir panel üzerinden hasta kaydı, sunulan sağlık hizmetlerinin planlaması, mali işlemlerin takibi ve geri bildirimlerin yönetimi yapılabilir.
 
 ---
