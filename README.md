@@ -14,8 +14,6 @@
 
 **A web-based healthcare tourism management application for organizing patient records, medical services, financial transactions, and patient feedback.**
 
-🌐 **Documentation:** [English](README.md) | [Türkçe](README.tr.md)
-
 🎥 **[Watch the Project Demo](https://youtu.be/qHOyQQmfemw)**
 
 </div>
